@@ -15,6 +15,6 @@
 
 ## 构建与许可证
 
-使用 JDK 17 和 Android SDK Platform 36，在仓库根目录运行 `bash gradlew :app:assembleDebug`。
+在 [Release](https://github.com/yz418748196/hongguo-landscape-lite/releases/tag/v1.0.1-lite) 下载并解压 `hongguo-module-1.0.1-source.zip`。使用 JDK 17 和 Android SDK Platform 36，在解压后的项目根目录运行 `bash gradlew :app:assembleDebug`。
 
 基线为上游提交 [ae5d678](https://github.com/KEJIYUNB/hongguo/commit/ae5d6781fcba23e3954654cd143f5142b8752fbf)。源码按 [GPL-3.0](LICENSE) 发布。
